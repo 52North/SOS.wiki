@@ -1,6 +1,8 @@
 
 # SOS 5.x Documentation
 
+> :warning: **This documentation might be outdated. Please refer to the official specifications for official reference**
+
 - - -
 
 *   [Quick Links](#Quick-Links)
