@@ -1,6 +1,10 @@
 Welcome to the SOS wiki!
 
-Pages:
+This hosts technical information about the 52°North implementation of the OGC Sensor Observation Service (SOS) Specification.
 
+Please refer to our [Sensor Web Tutorial](https://52north.github.io/sensor-web-tutorial/01_sdis-and-swe.html) for general information/documentation about the OGC SensorWeb.
+
+Documentation of our components:
+
+- [SOS Specification Documentation](SOS-Documentation)
 - [SOS 5.x Documentation](SOS-5.x-Documentation)
-- [SOS Spefication Documentation](SOS-Specification-Documentation)
