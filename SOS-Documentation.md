@@ -1,4 +1,6 @@
-# SOS Documentation
+# SOS Specification Documentation
+
+> :warning: **This documentation might be outdated. Please refer to the official specifications for official reference**
 
 - - -
 
@@ -35,7 +37,7 @@ Page contents
         *   [OGC TimeseriesML 1.0 enhancements](#OGC-TimeseriesML-10-enhancements)
         *   [UVF format encoding](#UVF-format-encoding)
         *   [WaterML qualifier and censoredReason](#WaterML-qualifier-and-censoredReason)
-        *    [![NEW](/pub/System/DocumentGraphics/new.png "NEW") Aquatic Informatics Aquarius Time-Series proxy](#A-Aquatic-Informatics-Aquarius-Time-45Series-proxy)
+        *    Aquatic Informatics Aquarius Time-Series proxy](#A-Aquatic-Informatics-Aquarius-Time-45Series-proxy)
     *   [Extensions](#Extensions)
         *   [INSPIRE Download Service extension](#INSPIRE-Download-Service-extension)
         *   [Air Quality Data e-Reporting extension](#Air-Quality-Data-e-Reporting-extension)
